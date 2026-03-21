@@ -27,7 +27,7 @@ jobs:
           token: "${{ steps.app-token.outputs.token }}"
 
       - name: 🚀 Release
-        uses: cycjimmy/semantic-release-action@v4
+        uses: cycjimmy/semantic-release-action@v6
         with:
           extra_plugins: |
             @semantic-release/exec@6
